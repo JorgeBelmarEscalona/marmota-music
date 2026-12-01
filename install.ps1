@@ -14,7 +14,7 @@ function step($m) { Write-Host ""; Write-Host "$E[38;5;209m$E[1m$m$E[0m" }
 $Msys    = if ($env:MSYS2_ROOT) { $env:MSYS2_ROOT } else { 'C:\msys64' }
 $Ucrt    = Join-Path $Msys 'ucrt64'
 $Bash    = Join-Path $Msys 'usr\bin\bash.exe'
-$Prefix  = Join-Path $env:LOCALAPPDATA 'Programs\MarmotaMusic'
+$Prefix  = if ($env:MARMOTA_PREFIX) { $env:MARMOTA_PREFIX } else { Join-Path $env:LOCALAPPDATA 'Programs\MarmotaMusic' }
 $BinDir  = Join-Path $Prefix 'bin'
 $Bin     = Join-Path $BinDir 'marmota-music.exe'
 $Config  = Join-Path $env:APPDATA 'marmota-music\config.json'
