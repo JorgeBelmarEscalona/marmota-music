@@ -168,7 +168,9 @@ El instalador:
    ahí GTK4, libmpv y Rust (entorno UCRT64); `yt-dlp` también con `winget`;
 2. compila y deja el programa, con las DLL de GTK y mpv que necesita, en
    `%LOCALAPPDATA%\Programs\MarmotaMusic\bin\marmota-music.exe` (agregado al
-   `PATH` del usuario);
+   `PATH` del usuario). Para instalarlo en otra carpeta, define antes
+   `MARMOTA_PREFIX`, por ejemplo
+   `$env:MARMOTA_PREFIX = 'D:\PROGRAMAS\MarmotaMusic'`;
 3. crea el arranque automático (carpeta *Inicio*) y un acceso en el menú
    Inicio;
 4. arranca el notch y, **la primera vez**, abre el asistente de cuentas.
